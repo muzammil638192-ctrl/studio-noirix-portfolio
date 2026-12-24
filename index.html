@@ -1,40 +1,19 @@
-<!doctype html>
-<!-- Home page: Studio introduction and service shortcuts. -->
+﻿<!doctype html>
+<!-- Home with the full studio portfolio — shared sections are built in script.js. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Studio Noirix</title>
+  <title>Cinematic Creative Studio | Studio Noirix</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="demos.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="motion.js" defer></script>
+<script src="back.js" defer></script>
 </head>
-<body>
-<header>
-  <a class="logo" href="index.html"><span class="mark"><img src="studio_noirix_logo.jpeg" alt=""></span>Studio Noirix</a>
-  <button aria-controls="menu" aria-expanded="false">Menu</button>
-  <nav id="menu">
-    <a href="index.html" aria-current="page">Home</a>
-    <a href="services.html">Services</a>
-    <a href="work.html">Work</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-  <a class="btn outline" href="contact.html">Let’s Talk <span aria-hidden="true">↗</span></a>
-</header>
-<main class="home">
-  <section class="hero">
-    <canvas aria-hidden="true"></canvas>
-    <div class="copy">
-      <div class="label">Independent creative studio</div>
-      <h1>Visuals that<br><em>leave a mark.</em></h1>
-      <p>Studio Noirix crafts video, design and ad content for brands that want to stand out.</p>
-      <div class="actions"><a class="btn" href="work.html">View Work <span aria-hidden="true">↗</span></a><a class="btn outline" href="contact.html">Get in Touch</a></div>
-    </div>
-  </section>
-  <section class="strip" aria-label="Explore services"><a href="services.html#service-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 9h18 M7 5l2 4m3-4 2 4m3-4 2 4 M11 12l4 2-4 2z"/></svg>Video Editing</a><a href="services.html#service-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l14 4 2 8-4 4-8-2z M3 3l8 8 M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M14 20l6-6 2 2-6 6z"/></svg>Graphic Design</a><a href="services.html#service-2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h6l10-5v16L9 15H3z M9 9v6 M5 15l2 6h3l-2-6 M22 10v4"/></svg>Ad Creatives</a><a href="services.html#service-3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2z M10 5h4 M11 19h2 M10 9l5 3-5 3z"/></svg>UGC Content</a></section>
-</main>
-<footer><a class="logo" href="index.html"><span class="mark"><img src="studio_noirix_logo.jpeg" alt=""></span>Studio Noirix</a><small>© 2026 Studio Noirix</small></footer>
+<body data-page="index">
+  <noscript>Enable JavaScript to explore Studio Noirix or <a href="https://wa.me/923099746808">contact us on WhatsApp</a>.</noscript>
 </body>
 </html>
