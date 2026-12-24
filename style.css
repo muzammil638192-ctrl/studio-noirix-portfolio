@@ -177,9 +177,14 @@ body:has(dialog[open]){overflow:hidden}
 }
 
 /* MDP client listing and featured website case study. */
-.clients{gap:22px}
-.mdp-client{font:500 clamp(20px,2vw,34px)/1.3 var(--serif)}
-.clients .btn{flex-shrink:0}
+.clients{gap:clamp(26px,5vw,96px)}
+.clients .label{margin:0;white-space:nowrap;font-family:Montserrat,Arial,sans-serif}
+.client-row,.mdp-client{display:flex;align-items:center;gap:clamp(16px,2vw,32px)}
+.client-row{flex:1;justify-content:space-between;border-left:1px solid var(--line);padding-left:4vw}
+.mdp-client{font:500 clamp(21px,2vw,32px)/1.25 var(--serif)}
+.mdp-client img{border-radius:10px;width:clamp(70px,7vw,100px);height:auto}
+.mdp-client small{display:block;margin-top:9px;font:500 13px Montserrat,Arial,sans-serif;letter-spacing:0;text-transform:none}
+.clients .btn{flex-shrink:0;height:46px;white-space:nowrap}
 #mdp{padding:0;margin-bottom:44px;scroll-margin-top:20px}
 #mdp[hidden]{display:none}
 #mdp:not([hidden]){display:grid;grid-template-columns:38% 1fr;align-items:stretch}
@@ -192,7 +197,15 @@ body:has(dialog[open]){overflow:hidden}
 .concepts{margin-bottom:22px}
 @media(max-width:860px){
   #mdp:not([hidden]){grid-template-columns:1fr}
-  .clients{flex-wrap:wrap}
+}
+@media(max-width:1000px){
+  .clients{flex-direction:column;align-items:stretch;gap:20px}
+  .client-row{border:0;padding:0}
+}
+@media(max-width:620px){
+  .client-row{flex-direction:column;align-items:stretch}
+  .mdp-client img{width:24%;max-width:88px}
+  .clients .btn{font-size:14px}
 }
 
 /* Live website links and the local-only guide shortcut. */

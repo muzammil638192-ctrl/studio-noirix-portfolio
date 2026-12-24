@@ -98,9 +98,16 @@ ${tabs('types',services.map(s=>s[1]))}
 </label>
 <div class="quote"><h3 id="category"></h3>${tabs('currency',['PKR','USD'])}</div>
 <div class="plans"></div><p>Final quotes depend on scope, timeline and revisions.</p></section>`;
-const clients = `<section class="clients"><div class="label">Our clients</div>
-  <a class="mdp-client" href="${page==='about'?'work.html':''}#mdp">${mdpName} ↘</a>
-  ${mdpLive}</section>`;
+const clients = `<section class="clients" aria-labelledby="clients-title">
+  <h2 class="label" id="clients-title">Our clients</h2>
+  <div class="client-row">
+    <a class="mdp-client" href="${page==='about'?'work.html':''}#mdp">
+      <img src="mdp-collage.png" alt="" width="88" height="88" loading="lazy">
+      <span>${mdpName}<small>View project details →</small></span>
+    </a>
+    ${mdpLive}
+  </div>
+</section>`;
 const faq = `<section><div class="label">FAQs</div><h2>Common <em>questions.</em></h2>
 <details><summary>How do I start a project?</summary><p>Choose a package and send your goals, references and deadline on WhatsApp.</p></details>
 <details><summary>How long will delivery take?</summary><p>We agree on milestones and a delivery date after reviewing your brief.</p></details>
