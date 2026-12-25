@@ -187,8 +187,3 @@ body:has(dialog[open]){overflow:hidden}
   .mdp-copy p,.mdp-copy li{font-size:14px;line-height:1.5}
   .mdp-copy p,#mdp h2,.mdp-copy h3,.mdp-copy details{margin:10px 0}
 }
-
-/* Use the square MDP collage on mobile. */
-@media(max-width:820px){
-  #mdp img{aspect-ratio:1}
-}

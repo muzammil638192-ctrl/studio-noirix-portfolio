@@ -164,14 +164,3 @@ if(page==='work'){
     }
   }
 }
-
-// Open the same MDP collage that the visitor sees.
-const mdpCover = document.querySelector(".mdp-cover");
-if (mdpCover) {
-  const mobileView = window.matchMedia("(max-width:820px)");
-  function updateMdpLink() {
-    mdpCover.href = mobileView.matches ? "mdp-collage.png" : "mdp-portrait.png";
-  }
-  updateMdpLink();
-  mobileView.addEventListener("change", updateMdpLink);
-}
