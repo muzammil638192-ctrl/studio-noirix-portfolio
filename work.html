@@ -1,19 +1,52 @@
-﻿<!doctype html>
-<!-- work page — shared sections are built in script.js. -->
+<!doctype html>
+<!-- Portfolio page. See our completed client work and interactive project demos. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Work | Studio Noirix</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="See our completed client work and interactive project demos.">
+  <title>Portfolio | Studio Noirix</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="demos.js" defer></script>
   <script src="script.js" defer></script>
-  <script src="motion.js" defer></script>
-<script src="back.js" defer></script>
+  <script src="back.js" defer></script>
 </head>
 <body data-page="work">
-  <noscript>Enable JavaScript to explore Studio Noirix or <a href="https://wa.me/923099746808">contact us on WhatsApp</a>.</noscript>
-</body>
-</html>
+<header>
+  <a class="logo" href="index.html"><span class="mark"><img src="studio_noirix_logo.jpeg" alt=""></span>Studio Noirix</a>
+  <button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+  <nav id="nav"><a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="work.html" aria-current="page">Portfolio</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a></nav>
+  <button class="btn talk" aria-haspopup="dialog">Let’s Talk ↗</button>
+</header>
+<main>
+<small>Portfolio</small><h1>Selected <em>work.</em></h1>
+<div class="switch"><button aria-pressed="true" data-view="clients">Client Work</button><button aria-pressed="false" data-view="demos">Demo Projects</button></div>
+<div id="clients"><article id="mdp">
+  <a class="mdp-cover" href="mdp-collage.png" target="_blank" rel="noopener"><img src="mdp-collage.png" loading="lazy" alt="View full MDP collage showing the homepage, muscle atlas, animated guide and patient registration"></a>
+  <div class="mdp-copy">
+    <small>Client project · Healthcare / NGO</small>
+    <h2>Muscular Dystrophy Pakistan (MDP)</h2>
+    <strong>Interactive Healthcare &amp; Nonprofit Platform</strong>
+    <p>An interactive healthcare platform designed to raise muscular dystrophy awareness, support patients and families, and streamline nonprofit operations through digital solutions.</p>
+    <details><summary>Multi-page dynamic website · 8 features</summary>
+      <ul>
+        <li>Interactive 3D Muscle Atlas</li><li>Animated Medical Guide</li>
+        <li>Patient Registration System</li><li>Donation Management</li>
+        <li>Volunteer Registration</li><li>Dynamic News &amp; Gallery</li>
+        <li>Admin Dashboard</li><li>English &amp; Urdu Support</li>
+      </ul>
+    </details>
+    <a class="btn" href="https://musculardystrophypk.org/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+  </div>
+</article></div>
+<div id="demos" hidden><div id="filters" class="switch"></div><div id="live-sites"></div></div>
+</main>
+<footer>© 2026 Studio Noirix</footer>
+<noscript><a href="mailto:contact.studionoirix@gmail.com">Email Studio Noirix</a></noscript>
+</body></html>

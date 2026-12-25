@@ -1,8 +1,8 @@
-﻿// Draw a rotating sculpture of gold filaments, with reduced-motion and pause controls.
+// Draw a rotating sculpture of gold filaments, with reduced-motion and pause controls.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const orb = document.querySelector('#orb');
 if (orb) {
-  document.querySelector('.intro').after(orb);
+
   const ctx = orb.getContext('2d');
   const pause = document.querySelector('#motion');
   let running = !reduced, visible = true, frame, last = 0, time = 0;
@@ -27,8 +27,8 @@ if (orb) {
     ctx.globalCompositeOperation='lighter';
     ctx.lineWidth=Math.max(.7,r/360);
     // Each cross-section follows the same gently folded loop in 3D.
-    for(let j=0;j<330;j++){
-      const a=tau*j/330;
+    for(let j=0;j<220;j++){
+      const a=tau*j/220;
       const wave=2*a+time*.44;
       const radius=r*(.99+.12*Math.sin(3*a+time*.3));
       const tube=r*(.31+.14*Math.cos(3*a+time*.3));

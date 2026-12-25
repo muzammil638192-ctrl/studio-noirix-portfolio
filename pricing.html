@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Pricing page. Compare packages and request a project quote in PKR or USD. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare packages and request a project quote in PKR or USD.">
+  <title>Pricing | Studio Noirix</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+  <script src="back.js" defer></script>
+</head>
+<body data-page="pricing">
+<header>
+  <a class="logo" href="index.html"><span class="mark"><img src="studio_noirix_logo.jpeg" alt=""></span>Studio Noirix</a>
+  <button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+  <nav id="nav"><a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="work.html">Portfolio</a>
+    <a href="pricing.html" aria-current="page">Pricing</a>
+    <a href="about.html">About</a></nav>
+  <button class="btn talk" aria-haspopup="dialog">Let’s Talk ↗</button>
+</header>
+<main>
+<small>Project packages</small><h1>Pricing<em>.</em></h1>
+<div class="choices"><label>Service<select id="service"><option value="web">Website Development</option><option value="mobile">Mobile App Development</option><option value="software">Software Development</option><option value="games">Game Development</option><option value="ai">AI & Automation</option><option value="video">Video Editing</option><option value="design">Graphic Design</option><option value="ads">Ad Creatives</option><option value="ugc">UGC Content</option></select></label>
+<label>Quote currency<select id="currency"><option>PKR</option><option>USD</option></select></label></div>
+<div id="plans" aria-live="polite"></div>
+<h2>Common questions</h2>
+<details><summary>How much will my project cost?</summary><p>Choose a package to request a quote in your preferred currency. We confirm the scope, price and revision rounds before work begins.</p></details>
+<details><summary>How long will delivery take?</summary><p>Send your deadline and any references. We’ll propose milestones for the first preview, feedback and final delivery.</p></details>
+<details><summary>Can I combine services?</summary><p>Yes. Tell us which services you need in your WhatsApp message for a combined quote.</p></details>
+</main>
+<footer>© 2026 Studio Noirix</footer>
+<noscript><a href="mailto:contact.studionoirix@gmail.com">Email Studio Noirix</a></noscript>
+</body></html>

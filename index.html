@@ -1,19 +1,45 @@
-﻿<!doctype html>
-<!-- Home with the full studio portfolio — shared sections are built in script.js. -->
+<!doctype html>
+<!-- Home page. Explore websites, mobile apps, business software and games by Studio Noirix. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cinematic Creative Studio | Studio Noirix</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore websites, mobile apps, business software and games by Studio Noirix.">
+  <title>Websites, Apps, Software &amp; Games | Studio Noirix</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="demos.js" defer></script>
+
   <script src="script.js" defer></script>
   <script src="motion.js" defer></script>
-<script src="back.js" defer></script>
 </head>
 <body data-page="index">
-  <noscript>Enable JavaScript to explore Studio Noirix or <a href="https://wa.me/923099746808">contact us on WhatsApp</a>.</noscript>
-</body>
-</html>
+<header>
+  <a class="logo" href="index.html"><span class="mark"><img src="studio_noirix_logo.jpeg" alt=""></span>Studio Noirix</a>
+  <button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+  <nav id="nav"><a href="index.html" aria-current="page">Home</a>
+    <a href="services.html">Services</a>
+    <a href="work.html">Portfolio</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a></nav>
+  <button class="btn talk" aria-haspopup="dialog">Let’s Talk ↗</button>
+</header>
+<main>
+<section class="hero">
+  <div class="intro">
+    <small>Software &amp; creative studio</small>
+    <h1>We build<br><em>digital products.</em></h1>
+    <p>Websites, mobile apps, custom software and games. We take your idea from the first sketch to launch.</p>
+    <div class="actions"><a class="btn" href="work.html">Explore Portfolio ↗</a><button class="talk text">Start a Project</button></div>
+  </div>
+  <div class="scene">
+    <div class="laptop"><canvas id="orb" aria-hidden="true"></canvas><span>STUDIO NOIRIX</span></div>
+    <div class="phone" aria-hidden="true"><b>N</b><div class="chart"><i style="height:22%"></i><i style="height:40%"></i><i style="height:28%"></i><i style="height:60%"></i><i style="height:49%"></i><i style="height:75%"></i><i style="height:94%"></i></div><i></i><i></i><i></i></div>
+    <button id="motion" aria-label="Pause animation">Ⅱ</button>
+  </div>
+</section>
+<div class="strip"><a href="services.html#web"><span>01</span> Websites</a><a href="services.html#mobile"><span>02</span> Mobile Apps</a><a href="services.html#software"><span>03</span> Software</a><a href="services.html#games"><span>04</span> Games</a><a href="services.html#ai"><span>05</span> AI & Automation</a></div>
+</main>
+<footer>© 2026 Studio Noirix</footer>
+<noscript><a href="mailto:contact.studionoirix@gmail.com">Email Studio Noirix</a></noscript>
+</body></html>
