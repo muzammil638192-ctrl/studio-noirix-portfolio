@@ -29,7 +29,7 @@ document.body.insertAdjacentHTML('beforeend', `<dialog id="talk" aria-labelledby
   <div class="label">Studio Noirix</div>
   <h2 id="talk-title">Let&rsquo;s <em>talk.</em></h2>
   <a class="btn" href="${chat('I would like to start a project.')}" target="_blank" rel="noopener noreferrer">
-    ${icon(profiles[4][2])} WhatsApp +92 309 9746808
+    ${icon(profiles[4][2])} WhatsApp
   </a>
   ${emailLink}
   ${socials}
@@ -117,45 +117,24 @@ if(page==='pricing'){
   showPrices();
 }
 
-// Show only actual demos, with filters for populated categories.
+// One portfolio for client work and published demos.
 if(page==='work'){
-  const tabs=document.querySelectorAll('[data-view]');
-  function view(id){
-    tabs.forEach(button=>{
-      const active=button.dataset.view===id;
-      button.setAttribute('aria-pressed',active);
-      $('#'+button.dataset.view).hidden=!active;
-    });
-  }
-  tabs.forEach(button=>button.onclick=()=>view(button.dataset.view));
-  if(location.hash==='#demos')view('demos');
   const list=$('#live-sites');
-  const demos=(window.studioDemos||[]).filter(d=>/^https?:\/\//i.test(d.url)&&d.name);
-  if(!demos.length)list.textContent='No demos published yet. See Client Work for completed projects.';
-  const types=[...new Set(demos.map(d=>d.category||'Websites'))];
-  if(types.length>1){
-    for(const type of ['All',...types]){
-      const button=document.createElement('button');
-      button.textContent=type;
-      button.setAttribute('aria-pressed',type==='All');
-      button.onclick=()=>{
-        for(const item of list.children)item.hidden=type!=='All'&&item.dataset.type!==type;
-        for(const option of $('#filters').children)option.setAttribute('aria-pressed',option===button);
-      };
-      $('#filters').append(button);
-    }
-  }
-  for (const demo of demos) {
-    if (!/^https?:\/\//i.test(demo.url)) continue;
+  const seen=new Set([$('#mdp .btn').href]);
+  for (const demo of window.studioDemos||[]) {
+    if(!demo?.name || !URL.canParse(demo.url) || !/^https?:\/\//i.test(demo.url))continue;
+    const url=new URL(demo.url).href;
+    if(seen.has(url))continue;
+    seen.add(url);
     const card=document.createElement('a');
     card.className='live-site';
     card.href=demo.url;
     card.dataset.type=demo.category||'Websites';
     card.target='_blank';
     card.rel='noopener noreferrer';
-    card.innerHTML='<small></small><h3 dir="auto"></h3><span>Live Demo ↗</span>';
-    card.querySelector('small').textContent=demo.type||card.dataset.type;
-    card.querySelector('h3').textContent=demo.name;
+    card.innerHTML='<small></small><h2 dir="auto"></h2><span>Live Demo ↗</span>';
+    card.querySelector('small').textContent='Demo · '+(demo.type||card.dataset.type);
+    card.querySelector('h2').textContent=demo.name;
     if(/^[a-f0-9-]{36}$/.test(demo.preview)){
       const mockup=document.createElement('div');
       mockup.className='device-pair';
@@ -169,6 +148,30 @@ if(page==='work'){
       }
       card.prepend(mockup);
     }
-    $('#live-sites').append(card);
+    list.append(card);
   }
+  const types=new Set([...list.children].map(card=>card.dataset.type));
+  if(types.size>1){
+    for(const type of ['All',...types]){
+      const button=document.createElement('button');
+      button.textContent=type;
+      button.setAttribute('aria-pressed',type==='All');
+      button.onclick=()=>{
+        for(const card of list.children)card.hidden=type!=='All'&&card.dataset.type!==type;
+        for(const option of $('#filters').children)option.setAttribute('aria-pressed',option===button);
+      };
+      $('#filters').append(button);
+    }
+  }
+}
+
+// Open the same MDP collage that the visitor sees.
+const mdpCover = document.querySelector(".mdp-cover");
+if (mdpCover) {
+  const mobileView = window.matchMedia("(max-width:820px)");
+  function updateMdpLink() {
+    mdpCover.href = mobileView.matches ? "mdp-collage.png" : "mdp-portrait.png";
+  }
+  updateMdpLink();
+  mobileView.addEventListener("change", updateMdpLink);
 }

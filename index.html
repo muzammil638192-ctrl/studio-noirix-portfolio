@@ -1,11 +1,11 @@
 <!doctype html>
-<!-- Home page. Explore websites, mobile apps, business software and games by Studio Noirix. -->
+<!-- Home page. Explore websites, mobile apps and games by Studio Noirix. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explore websites, mobile apps, business software and games by Studio Noirix.">
-  <title>Websites, Apps, Software &amp; Games | Studio Noirix</title>
+  <meta name="description" content="Explore websites, mobile apps and games by Studio Noirix.">
+  <title>Websites, Apps &amp; Games | Studio Noirix</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
@@ -27,18 +27,40 @@
 <main>
 <section class="hero">
   <div class="intro">
-    <small>Software &amp; creative studio</small>
-    <h1>We build<br><em>digital products.</em></h1>
-    <p>Websites, mobile apps, custom software and games. We take your idea from the first sketch to launch.</p>
-    <div class="actions"><a class="btn" href="work.html">Explore Portfolio ↗</a><button class="talk text">Start a Project</button></div>
+    <small>Development studio</small>
+    <h1><span>We design.</span><span>We develop.</span><span><em>We create.</em></span></h1>
+    <p>We build websites, mobile apps and games, from the first prototype to launch.</p>
+    <div class="actions"><a class="btn" href="#work">Explore Portfolio ↓</a><button class="talk text">Start a Project</button></div>
   </div>
-  <div class="scene">
-    <div class="laptop"><canvas id="orb" aria-hidden="true"></canvas><span>STUDIO NOIRIX</span></div>
-    <div class="phone" aria-hidden="true"><b>N</b><div class="chart"><i style="height:22%"></i><i style="height:40%"></i><i style="height:28%"></i><i style="height:60%"></i><i style="height:49%"></i><i style="height:75%"></i><i style="height:94%"></i></div><i></i><i></i><i></i></div>
-    <button id="motion" aria-label="Pause animation">Ⅱ</button>
+  <canvas id="orb" aria-hidden="true"></canvas>
+  <div class="base"><a href="#services">Scroll to explore &darr;</a>
+    <button id="motion" aria-label="Pause animation">II</button>
   </div>
 </section>
-<div class="strip"><a href="services.html#web"><span>01</span> Websites</a><a href="services.html#mobile"><span>02</span> Mobile Apps</a><a href="services.html#software"><span>03</span> Software</a><a href="services.html#games"><span>04</span> Games</a><a href="services.html#ai"><span>05</span> AI & Automation</a></div>
+<section class="chapter" id="services">
+  <h2>Our <em>services.</em></h2>
+  <p>Explore website, mobile app and game development, plus our software and creative services.</p>
+  <a class="btn" href="services.html">View All Services ?</a>
+</section>
+<section class="chapter" id="work">
+  <h2>Project <em>showcase.</em></h2>
+  <article class="spotlight">
+  <a href="work.html#mdp"><picture><source media="(max-width:820px)" srcset="mdp-collage.png" width="1254" height="1254"><img src="mdp-portrait.png" loading="lazy" width="1080" height="1920" alt="Explore the Muscular Dystrophy Pakistan website project"></picture></a>
+  <div>
+    <small>Completed project · Healthcare</small>
+    <h2>Muscular Dystrophy <em>Pakistan.</em></h2>
+    <p>A mobile-friendly website and patient registration system built to help MDP reach families across Pakistan and share its work internationally.</p>
+    <a class="btn" href="work.html#mdp">View Project ↗</a>
+  </div>
+  </article>
+  <a class="text" href="work.html">Browse all projects ↗</a>
+</section>
+<section class="chapter studio" id="about">
+  <small>About the studio</small>
+  <h2>Studio <em>Noirix.</em></h2>
+  <p>We bring development, design and video production together to build digital products and introduce them to your audience.</p>
+  <a class="text" href="about.html">How we work ↗</a>
+</section>
 </main>
 <footer>© 2026 Studio Noirix</footer>
 <noscript><a href="mailto:contact.studionoirix@gmail.com">Email Studio Noirix</a></noscript>

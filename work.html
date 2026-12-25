@@ -25,27 +25,31 @@
   <button class="btn talk" aria-haspopup="dialog">Let’s Talk ↗</button>
 </header>
 <main>
-<small>Portfolio</small><h1>Selected <em>work.</em></h1>
-<div class="switch"><button aria-pressed="true" data-view="clients">Client Work</button><button aria-pressed="false" data-view="demos">Demo Projects</button></div>
-<div id="clients"><article id="mdp">
-  <a class="mdp-cover" href="mdp-collage.png" target="_blank" rel="noopener"><img src="mdp-collage.png" loading="lazy" alt="View full MDP collage showing the homepage, muscle atlas, animated guide and patient registration"></a>
+<h1>Project <em>showcase.</em></h1>
+<div id="filters" class="switch" role="group" aria-label="Filter work by category"></div>
+<div id="live-sites">
+<article id="mdp" data-type="Websites">
+  <a class="mdp-cover" href="mdp-portrait.png" target="_blank" rel="noopener"><picture><source media="(max-width:820px)" srcset="mdp-collage.png" width="1254" height="1254"><img src="mdp-portrait.png" alt="Open the full MDP preview with the muscle atlas, animated guide and patient registration"></picture></a>
   <div class="mdp-copy">
-    <small>Client project · Healthcare / NGO</small>
-    <h2>Muscular Dystrophy Pakistan (MDP)</h2>
-    <strong>Interactive Healthcare &amp; Nonprofit Platform</strong>
-    <p>An interactive healthcare platform designed to raise muscular dystrophy awareness, support patients and families, and streamline nonprofit operations through digital solutions.</p>
-    <details><summary>Multi-page dynamic website · 8 features</summary>
+    <small>Client work · Healthcare / NGO</small>
+    <h2>Muscular Dystrophy Pakistan</h2>
+    <p>A mobile-friendly patient registration system for Pakistan, paired with a public website that showcases MDP’s work to an international audience.</p>
+    <h3>The brief</h3>
+    <p>MDP needed an affordable way to collect patient registrations from across Pakistan. Families needed to submit information from their phones, and staff needed a way to manage registrations and upload website updates from mobile devices.</p>
+    <h3>What we built</h3>
+    <p>We built the public website and registration forms. Patient submissions feed into a spreadsheet with a dashboard for reviewing registrations. Free hosting helped keep the website within budget.</p>
+    <p><strong>Admin options</strong><br>We offered a custom web admin panel and an Android admin app as options for managing the site from a phone.</p>
+    <details><summary>Explore website features</summary>
       <ul>
         <li>Interactive 3D Muscle Atlas</li><li>Animated Medical Guide</li>
         <li>Patient Registration System</li><li>Donation Management</li>
         <li>Volunteer Registration</li><li>Dynamic News &amp; Gallery</li>
-        <li>Admin Dashboard</li><li>English &amp; Urdu Support</li>
+        <li>Spreadsheet dashboard for registrations</li><li>English &amp; Urdu Support</li>
       </ul>
     </details>
-    <a class="btn" href="https://musculardystrophypk.org/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+    <a class="btn" href="https://musculardystrophypk.org/" target="_blank" rel="noopener noreferrer">Visit Website <span>↗</span></a>
   </div>
 </article></div>
-<div id="demos" hidden><div id="filters" class="switch"></div><div id="live-sites"></div></div>
 </main>
 <footer>© 2026 Studio Noirix</footer>
 <noscript><a href="mailto:contact.studionoirix@gmail.com">Email Studio Noirix</a></noscript>

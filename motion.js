@@ -1,4 +1,4 @@
-// Draw a rotating sculpture of gold filaments, with reduced-motion and pause controls.
+﻿// Draw a rotating sculpture of gold filaments, with reduced-motion and pause controls.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const orb = document.querySelector('#orb');
 if (orb) {
@@ -27,8 +27,8 @@ if (orb) {
     ctx.globalCompositeOperation='lighter';
     ctx.lineWidth=Math.max(.7,r/360);
     // Each cross-section follows the same gently folded loop in 3D.
-    for(let j=0;j<220;j++){
-      const a=tau*j/220;
+    for(let j=0;j<330;j++){
+      const a=tau*j/330;
       const wave=2*a+time*.44;
       const radius=r*(.99+.12*Math.sin(3*a+time*.3));
       const tube=r*(.31+.14*Math.cos(3*a+time*.3));
@@ -79,10 +79,10 @@ if (orb) {
 if(!reduced){
   const observer=new IntersectionObserver(entries=>{
     for(const entry of entries)if(entry.isIntersecting){
-      entry.target.animate([{opacity:.2,transform:'translateY(24px)'},{opacity:1,transform:'none'}],{duration:650,easing:'ease-out'});
+      entry.target.animate([{opacity:0,transform:'translateY(36px)'},{opacity:1,transform:'none'}],{duration:680,easing:'cubic-bezier(.2,.7,.2,1)'});
       observer.unobserve(entry.target);
     }
   });
-  document.querySelectorAll('section:not(:first-child)').forEach(section=>observer.observe(section));
+  document.querySelectorAll('.chapter > *').forEach(item=>observer.observe(item));
   document.querySelector('header .mark').animate([{transform:'rotate(-90deg) scale(.3)',opacity:0},{transform:'none',opacity:1}],800);
 }
